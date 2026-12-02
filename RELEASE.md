@@ -100,5 +100,11 @@ This release updates verl in AMD LLM Extension from 0.9.0 to 0.9.1, and adds sup
 
 ### Triton Inference Server 26.10
 
-This release updates Triton Inference Server in AMD LLM Extension from 25.12 to 26.10, and adds support for ROCm 10.2.0 on AMD Instinct MI300X and MI355X GPUs with [PyTorch 2.14.0](https://github.com/ROCm/pytorch/tree/release/2.14) and Python 3.12. The container image is Debian 12. Triton Inference Server 26.10 requires [ONNX Runtime 1.29.0](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/onnxruntime.html#install-onnx-runtime-for-rocm) and [MIGraphX EP 1.0.0+rocm10.2.0](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/onnxruntime.html#install-onnx-runtime-using-pip).
+This release updates Triton Inference Server in AMD LLM Extension from 25.12 to 26.10, and adds support for ROCm 10.2.0 on AMD Instinct MI300X, MI325X, MI350X, and MI355X GPUs with [PyTorch 2.14.0](https://github.com/ROCm/pytorch/tree/release/2.14) and Python 3.12. The container image is Debian 12. Triton Inference Server 26.10 requires [ONNX Runtime 1.29.0](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/onnxruntime.html#install-onnx-runtime-for-rocm) and [MIGraphX EP 1.0.0+rocm10.2.0](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/onnxruntime.html#install-onnx-runtime-using-pip).
+
+The prebuilt all-in-one Docker image includes the ONNX Runtime, Python, PyTorch, and TensorFlow backends, with code objects for both `gfx942` (MI300X, MI325X) and `gfx950` (MI350X, MI355X). The TensorFlow backend is based on the upstream Triton Inference Server r25.07 release, which is the latest upstream release of that backend. This release also adds a [MIGraphX configuration reference](https://rocm.docs.amd.com/projects/triton-inference-server/en/docs-26.11/reference/triton-inference-server-migraphx-config.html) and instructions for building the TensorFlow backend from source.
+
+#### Known issues
+
+- **vLLM backend**: The vLLM backend is supported, but it is not included in the all-in-one Docker image because of PyTorch version dependency conflicts. A separate image might be released.
 
