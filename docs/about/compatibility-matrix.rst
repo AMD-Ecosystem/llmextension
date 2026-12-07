@@ -14,7 +14,7 @@ Use the following matrix to view the AMD LLM Extension compatibility and system 
 
 .. |flashinfer-0-6-18-26-10-src| raw:: html
 
-   <a href="https://github.com/AMD-Ecosystem/flashinfer/blob/release/0.6.18+amd.1/docker/Dockerfile.rocm" aria-label="Dockerfile"><i class="fab fa-github"></i></a>
+   <a href="https://github.com/AMD-Ecosystem/flashinfer/blob/release/0.6.18%2Bamd.2/docker/Dockerfile.rocm" aria-label="Dockerfile"><i class="fab fa-github"></i></a>
 
 .. |ray-2-59-0-26-10-src| raw:: html
 
