@@ -8,7 +8,9 @@
 AMD LLM Extension compatibility matrix
 **************************************************************************************
 
-Each component appears under the AMD LLM Extension release that last updated it. Components not listed under 26.11 are unchanged: FlashInfer 0.6.18 (26.10) and ROCm-RAG 1.0.0 (26.04).
+.. note::
+
+   Each component appears under the AMD LLM Extension release that last updated it. Components not listed under 26.11 are unchanged: FlashInfer 0.6.18 (26.10) and ROCm-RAG 1.0.0 (26.04).
 
 Use the following matrix to view the AMD LLM Extension compatibility and system requirements across releases:
 
