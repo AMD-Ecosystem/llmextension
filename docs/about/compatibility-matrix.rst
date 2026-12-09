@@ -89,7 +89,7 @@ Use the following matrix to view the AMD LLM Extension compatibility and system 
    <a href="https://hub.docker.com/r/rocm/verl/tags?name=verl-0.3.0" aria-label="rocm/verl"><i class="fab fa-docker"></i></a>
 
 .. table::
-   :widths: 10 22 14 12 14 16 8 10
+   :widths: 12 20 12 10 12 14 9 11
    :align: left
    :class: compat-matrix format-big-table
 
