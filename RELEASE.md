@@ -11,9 +11,9 @@
 <!-- markdownlint-disable no-missing-space-atx              -->
 <!-- spellcheck-disable                                     -->
 
-# AMD LLM Extension 26.10 release notes
+# AMD LLM Extension 26.11 release notes
 
-This is the eighth release of the AMD LLM Extension toolkit, an open-source software toolkit built on the ROCm platform for large language model (LLM) extensions, integrations, and performance enablement on AMD GPUs. The domain brings together training, post-training, inference, and orchestration components to make modern LLM stacks practical and reproducible on AMD hardware.
+This is the ninth release of the AMD LLM Extension toolkit, an open-source software toolkit built on the ROCm platform for large language model (LLM) extensions, integrations, and performance enablement on AMD GPUs. The domain brings together training, post-training, inference, and orchestration components to make modern LLM stacks practical and reproducible on AMD hardware.
 
 - [Release highlights](#release-highlights)
 - [System requirements](#system-requirements)
@@ -23,21 +23,22 @@ This is the eighth release of the AMD LLM Extension toolkit, an open-source soft
 ## Release highlights
 
 ```{note}
-AMD LLM Extension 26.10 introduces updates to two components (FlashInfer and Ray) as part of the toolkit; other components remain unchanged (verl, ROCm-RAG, and Triton Inference Server).
+AMD LLM Extension 26.11 introduces updates to three components (Ray, verl, and Triton Inference Server) as part of the toolkit; other components remain unchanged (FlashInfer and ROCm-RAG).
 ```
 
-This release updates the following components with support for [ROCm 10.1.0](https://rocm.docs.amd.com/en/docs-10.1.0/):
+This release updates the following components with support for [ROCm 10.2.0](https://rocm.docs.amd.com/en/docs-10.2.0/):
 
-* [FlashInfer](https://rocm.docs.amd.com/projects/flashinfer/en/docs-26.10/) is a library and kernel generator that provides high-performance LLM GPU kernels, including attention and decoding operators.
-* [Ray](https://rocm.docs.amd.com/projects/ray/en/docs-26.10/) is an open-source framework for scaling Python and AI workloads, providing the distributed compute and orchestration layer used by verl for multi-GPU and multi-node training.
+* [Ray](https://rocm.docs.amd.com/projects/ray/en/docs-26.11/) is an open-source framework for scaling Python and AI workloads, providing the distributed compute and orchestration layer used by verl for multi-GPU and multi-node training.
+* [verl](https://rocm.docs.amd.com/projects/verl/en/docs-26.11/) is an open-source framework for reinforcement-learning post-training of large language models and is the reference implementation of HybridFlow.
+* [Triton Inference Server](https://rocm.docs.amd.com/projects/triton-inference-server/en/docs-26.11/) is a model server for machine learning inference, including concurrent model execution and framework backends on AMD Instinct GPUs.
 
 ## System requirements
 
-AMD LLM Extension components span a range of ROCm version requirements depending on the specific component. Ensure you follow the installation instructions for each component, which list the exact ROCm dependencies, or refer to the [Compatibility matrix](https://rocm.docs.amd.com/projects/llmextension/en/docs-26.10/about/compatibility-matrix.html) to verify the supported ROCm versions.  
+AMD LLM Extension components span a range of ROCm version requirements depending on the specific component. Ensure you follow the installation instructions for each component, which list the exact ROCm dependencies, or refer to the [Compatibility matrix](https://rocm.docs.amd.com/projects/llmextension/en/docs-26.11/about/compatibility-matrix.html) to verify the supported ROCm versions.  
 
 ## AMD LLM Extension components
 
-The following table lists AMD LLM Extension component versions for the 26.10 release. 
+The following table lists AMD LLM Extension component versions for the 26.11 release. 
 Click {fab}`github` to go to the component's source on GitHub.
 
 <div class="pst-scrollable-table-container">
@@ -55,24 +56,24 @@ Click {fab}`github` to go to the component's source on GitHub.
         </colgroup>
         <tbody class="rocm-llmext-components">
             <tr>
-                <td><a href="https://rocm.docs.amd.com/projects/flashinfer/en/docs-26.10/">FlashInfer</a></td>
-                <td>0.5.3&nbsp;&Rightarrow;&nbsp;<a href="#flashinfer-0-6-18">0.6.18</a></td>
-                <td><a href="https://github.com/AMD-Ecosystem/flashinfer/tree/release/0.6.18%2Bamd.2"><i class="fab fa-github fa-lg"></i></a></td>
-            </tr>
-            <tr>
-                <td><a href="https://rocm.docs.amd.com/projects/ray/en/docs-26.10/">Ray</a></td>
-                <td>2.58.0&nbsp;&Rightarrow;&nbsp;<a href="#ray-2-59-0">2.59.0</a></td>
+                <td><a href="https://rocm.docs.amd.com/projects/ray/en/docs-26.11/">Ray</a></td>
+                <td>2.59.0&nbsp;&Rightarrow;&nbsp;<a href="#ray-2-59-0">2.59.0</a></td>
                 <td><a href="https://github.com/AMD-Ecosystem/ray/tree/release/2.59.0.amd0"><i class="fab fa-github fa-lg"></i></a></td>
             </tr>
             <tr>
-                <td><a href="https://rocm.docs.amd.com/projects/verl/en/docs-26.09/">verl</a></td>
-                <td>0.9.0</td>
-                <td><a href="https://github.com/AMD-Ecosystem/verl/tree/release/0.9.0.amd0"><i class="fab fa-github fa-lg"></i></a></td>
+                <td><a href="https://rocm.docs.amd.com/projects/verl/en/docs-26.11/">verl</a></td>
+                <td>0.9.0&nbsp;&Rightarrow;&nbsp;<a href="#verl-0-9-1">0.9.1</a></td>
+                <td><a href="https://github.com/AMD-Ecosystem/verl/tree/release/0.9.1.amd0"><i class="fab fa-github fa-lg"></i></a></td>
             </tr>
             <tr>
-                <td><a href="https://rocm.docs.amd.com/projects/triton-inference-server/en/docs-26.03/">Triton Inference Server</a></td>
-                <td>25.12</td>
-                <td><a href="https://github.com/AMD-Ecosystem/triton-inference-server-server/tree/release/r25.12%2Bamd.1"><i class="fab fa-github fa-lg"></i></a></td>
+                <td><a href="https://rocm.docs.amd.com/projects/triton-inference-server/en/docs-26.11/">Triton Inference Server</a></td>
+                <td>25.12&nbsp;&Rightarrow;&nbsp;<a href="#triton-inference-server-26-10">26.10</a></td>
+                <td><a href="https://github.com/AMD-Ecosystem/triton-inference-server-server/tree/release/r26.10.amd0"><i class="fab fa-github fa-lg"></i></a></td>
+            </tr>
+            <tr>
+                <td><a href="https://rocm.docs.amd.com/projects/flashinfer/en/docs-26.10/">FlashInfer</a></td>
+                <td>0.6.18</td>
+                <td><a href="https://github.com/AMD-Ecosystem/flashinfer/tree/release/0.6.18%2Bamd.2"><i class="fab fa-github fa-lg"></i></a></td>
             </tr>
             <tr>
                 <td><a href="https://rocm.docs.amd.com/projects/rocm-rag/en/docs-26.04/">ROCm-RAG</a></td>
@@ -85,15 +86,29 @@ Click {fab}`github` to go to the component's source on GitHub.
 
 ## Detailed component changelogs
 
-### FlashInfer 0.6.18
-
-This release updates FlashInfer in AMD LLM Extension from 0.5.3 to 0.6.18, and adds support for ROCm 10.1.0 on AMD Instinct MI300X, MI325X, MI350X, and MI355X GPUs with PyTorch 2.12.0 and Python 3.12 on Ubuntu 24.04. FlashInfer 0.6.18 requires [AITER 0.1.21.post2](https://github.com/ROCm/aiter/releases/tag/v0.1.21.post2), built from source.
-
 ### Ray 2.59.0
 
-This release updates Ray in AMD LLM Extension from 2.58.0 to 2.59.0, and adds support for ROCm 10.1.0 on AMD Instinct MI300X, MI325X, MI350X, and MI355X GPUs with PyTorch 2.13.0 and Python 3.14 on Ubuntu 24.04. Ray 2.59.0 requires [vLLM 0.29.0](https://github.com/vllm-project/vllm/releases/tag/v0.29.0).
+This release keeps Ray at 2.59.0 in AMD LLM Extension and adds support for ROCm 10.2.0 on AMD Instinct MI300X, MI325X, MI350X, and MI355X GPUs with PyTorch 2.14.0 and Python 3.14 on Ubuntu 24.04.
+
+Ray 2.59.0 requires [vLLM 0.32.1](https://github.com/vllm-project/vllm/releases/tag/v0.32.1rc0).
 
 #### Known issues
 
 - **RayTrain**: It is recommended to use the legacy V1 API by explicitly setting `os.environ["RAY_TRAIN_V2_ENABLED"] = "0"`.
+
+### verl 0.9.1
+
+This release updates verl in AMD LLM Extension from 0.9.0 to 0.9.1, and adds support for ROCm 10.2.0 on AMD Instinct MI300X, MI325X, MI350X, and MI355X GPUs with PyTorch 2.16.0 and Python 3.12 on Ubuntu 24.04.
+
+verl 0.9.1 requires [vLLM 0.32.0](https://github.com/vllm-project/vllm/releases/tag/v0.32.0) and [SGLang 0.5.23](https://github.com/sgl-project/sglang/releases/tag/v0.5.23). The recommended version of Ray is [2.60.1](https://github.com/ray-project/ray/releases/tag/ray-2.60.1), which is preinstalled in the Docker image.
+
+### Triton Inference Server 26.10
+
+This release updates Triton Inference Server in AMD LLM Extension from 25.12 to 26.10, and adds support for ROCm 10.2.0 on AMD Instinct MI300X, MI325X, MI350X, and MI355X GPUs with [PyTorch 2.14.0](https://github.com/ROCm/pytorch/tree/release/2.14) and Python 3.12. The container image is Debian 12. Triton Inference Server 26.10 requires [ONNX Runtime 1.29.0](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/onnxruntime.html#install-onnx-runtime-for-rocm) and [MIGraphX EP 1.0.0+rocm10.2.0](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/onnxruntime.html#install-onnx-runtime-using-pip).
+
+The prebuilt all-in-one Docker image includes the ONNX Runtime, Python, PyTorch, and TensorFlow backends, with code objects for both `gfx942` (MI300X, MI325X) and `gfx950` (MI350X, MI355X). The TensorFlow backend is based on the upstream Triton Inference Server r25.07 release, which is the latest upstream release of that backend. This release also adds a [MIGraphX configuration reference](https://rocm.docs.amd.com/projects/triton-inference-server/en/docs-26.11/reference/triton-inference-server-migraphx-config.html) and instructions for building the TensorFlow backend from source.
+
+#### Known issues
+
+- **vLLM backend**: The vLLM backend isn't supported in this release. It is not included in the all-in-one Docker image because of PyTorch version dependency conflicts.
 

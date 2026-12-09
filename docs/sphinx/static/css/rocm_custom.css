@@ -26,6 +26,23 @@ a svg:hover {
     overflow-wrap: anywhere;
 }
 
+/* Keep headings inside their own cells: wrap at word boundaries first, only
+   break inside a word as a last resort, and tighten the padding/font size so
+   the longer headings fit without a horizontal scrollbar. */
+table.compat-matrix thead th {
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: manual;
+    vertical-align: bottom;
+    font-size: 0.95em;
+    line-height: 1.3;
+    padding: 0.5rem 0.4rem;
+}
+
+table.compat-matrix tbody td {
+    padding: 0.5rem 0.4rem;
+}
+
 /* Collapse borders on the table element itself */
 table.compat-matrix {
   border-collapse: collapse;
