@@ -100,7 +100,7 @@ Ray 2.59.0 requires [vLLM 0.32.1](https://github.com/vllm-project/vllm/releases/
 
 This release updates verl in AMD LLM Extension from 0.9.0 to 0.9.1, and adds support for ROCm 10.2.0 on AMD Instinct MI300X, MI325X, MI350X, and MI355X GPUs with PyTorch 2.16.0 and Python 3.12 on Ubuntu 24.04.
 
-verl 0.9.1 requires [vLLM 0.32.0](https://github.com/vllm-project/vllm/releases/tag/v0.32.0) and [SGLang 0.5.23](https://github.com/sgl-project/sglang/releases/tag/v0.5.23). The recommended version of Ray is [2.60.1](https://github.com/ray-project/ray/releases/tag/ray-2.60.1), which is preinstalled in the Docker image.
+verl 0.9.1 requires [vLLM 0.32.0](https://github.com/vllm-project/vllm/releases/tag/v0.32.0) or [SGLang 0.5.23](https://github.com/sgl-project/sglang/releases/tag/v0.5.23). The recommended version of Ray is [2.60.1](https://github.com/ray-project/ray/releases/tag/ray-2.60.1), which is preinstalled in the Docker image.
 
 ### Triton Inference Server 26.10
 
