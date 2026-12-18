@@ -68,7 +68,7 @@ AMD LLM Extension documentation is organized into the following categories:
     * `FlashInfer on ROCm blog <https://rocm.blogs.amd.com/artificial-intelligence/flashinfer-release3/README.html>`__
     * `Ray on ROCm blog <https://rocm.blogs.amd.com/artificial-intelligence/rocm10.1-ray/README.html>`__
     * `ROCm-RAG blog <https://rocm.blogs.amd.com/artificial-intelligence/rag-pipeline-vllm/README.html>`__
-    * `Triton Inference Server blog <https://rocm.blogs.amd.com/artificial-intelligence/triton-inference-server/README.html>`__
+    * `Triton Inference Server on ROCm blog <https://rocm.blogs.amd.com/artificial-intelligence/triton-r26-10/README.html>`__
     * `verl on ROCm blog <https://rocm.blogs.amd.com/artificial-intelligence/verl_0.9.0_rocm7.15/README.html>`__
 
 
